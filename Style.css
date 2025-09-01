@@ -1,0 +1,35 @@
+h1{
+    color: rgb(7, 35, 135);
+    text-align: center;
+    /* text-decoration:line-through; */
+    text-indent: 50%;
+    /* text-decoration-thickness: 10px; */
+    text-shadow: 10%;
+}
+#about{
+    color: rgb(74, 44, 5);
+    background-color: antiquewhite;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: medium;
+    text-shadow: 1px 1px 2px pink;
+
+}
+#skills{
+    color: rgb(74, 44, 5);
+    background-color: antiquewhite;
+    text-shadow: 1px 1px 2px pink;
+}
+#projects{
+    color: rgb(74, 44, 5);
+    background-color: antiquewhite;
+    text-shadow: 1px 1px 2px pink;
+}
+#education{
+    color: rgb(74, 44, 5);
+    background-color: antiquewhite;
+}
+#contact{
+
+    color: rgb(74, 44, 5);
+    background-color: antiquewhite;
+}
